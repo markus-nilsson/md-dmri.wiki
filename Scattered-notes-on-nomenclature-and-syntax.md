@@ -1,5 +1,3 @@
-# Scattered notes on nomenclature and coding syntax
-
 Generally, avoid capital letters in variable and function names.
 
 ## Variable names
